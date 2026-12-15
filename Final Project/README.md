@@ -1,6 +1,6 @@
 # Final Project: Evil-Eye Clutch
 
-**Team:** Ammar Syed (as4422, [ammarsyed](https://github.com/ammarsyed)): firmware, electronics, soldering, journal sync. Dhanushikka (Dhanu) Ravichandiran ([rdhanushikka](https://github.com/rdhanushikka)): concept, CAD, printing, assembly.
+**Team:** Ammar Syed (as4422, [ammarsyed](https://github.com/ammarsyed)) and Dhanushikka (Dhanu) Ravichandiran ([rdhanushikka](https://github.com/rdhanushikka)). We worked on everything together: concept, CAD, 3D printing, assembly, firmware, electronics and soldering.
 
 A talisman that listens. Press the button on the clutch and the dome flips away from the blue eye, which records what you say and takes one photo through its pupil. Press again and it closes. The entries become a private journal on your laptop.
 
