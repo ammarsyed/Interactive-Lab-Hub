@@ -10,6 +10,8 @@ It is worth spending a little time thinking about how you mark time, and what wo
 **Please indicate anyone you collaborated with on this Lab here.**
 Be generous in acknowledging their contributions! And also recognizing any other influences (e.g. from YouTube, Github, Twitter) that informed your design. 
 
+Ammar Syed (as4422) worked on this lab with Dhanushikka (Dhanu) Ravichandiran ([rdhanushikka](https://github.com/rdhanushikka)).
+
 ## Prep
 
 1. ### Set up your Lab 2 Github

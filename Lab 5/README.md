@@ -1,10 +1,10 @@
 # Observant Systems: Overnight Sensation
 
-**Team:**
+**Team:** Ammar Syed and Dhanushikka (Dhanu) Ravichandiran
 
-**Members:** Full Name (netid, github-handle), ...
+**Members:** Ammar Syed (as4422, [ammarsyed](https://github.com/ammarsyed)), Dhanushikka Ravichandiran ([rdhanushikka](https://github.com/rdhanushikka))
 
-**Project name:**
+**Project name:** Water by the Bed
 
 <details>
 	<summary><strong>Instructions for Students (Click to Expand)</strong></summary>
